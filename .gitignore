@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local downloads, generated test variants and experiment outputs
+/.cache/
+/installed/
+/runs/
+/.idea/
+*.part
